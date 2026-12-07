@@ -86,7 +86,6 @@ import SocialLinks from '../shared/SocialLinks.astro';
         © 2024 - 2026 <strong>MD AGRI TRADING CO., LTD</strong> (Minh Tam Trading). Bản quyền được bảo lưu.
       </p>
       <div class="footer-badges">
-        <span class="geo-tag"><i class="bi bi-check-circle-fill"></i> GEO-Optimized</span>
         <span class="geo-tag"><i class="bi bi-shield-fill-check"></i> MD AGRI &bull; Mekong Delta Agri</span>
       </div>
     </div>
@@ -209,6 +208,9 @@ import SocialLinks from '../shared/SocialLinks.astro';
   .footer-links a {
     color: #dbe8d8;
     font-size: 0.92rem;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     transition: all var(--transition-fast);
   }
 
@@ -244,8 +246,9 @@ import SocialLinks from '../shared/SocialLinks.astro';
   }
 
   .btn-sm {
-    padding: 8px 16px;
-    font-size: 0.88rem;
+    padding: 10px 18px;
+    min-height: 44px;
+    font-size: 0.9rem;
   }
 
   /* Bottom */

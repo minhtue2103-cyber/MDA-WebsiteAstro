@@ -67,13 +67,20 @@ const formattedDate = new Date(publishDate).toLocaleDateString('vi-VN', {
   day: 'numeric',
 });
 
-const computedRole = type === 'news'
-  ? 'legal'
-  : (category === 'Chứng Từ & Pháp Lý XNK'
+const authorLower = (author || '').toLowerCase();
+const computedRole = authorLower.includes('jen')
+  ? 'jen-pham'
+  : authorLower.includes('tuệ') || authorLower.includes('tue')
+    ? 'tue-pham'
+    : authorLower.includes('pháp lý') || authorLower.includes('ban ')
       ? 'legal'
-      : (category === 'Đào Tạo XNK Thực Chiến' || category === 'AI Marketing Quốc Tế'
-          ? 'jen-pham'
-          : 'tue-pham'));
+      : type === 'news'
+        ? 'legal'
+        : category === 'Chứng Từ & Pháp Lý XNK'
+          ? 'legal'
+          : category === 'Đào Tạo XNK Thực Chiến' || category === 'AI Marketing Quốc Tế'
+            ? 'jen-pham'
+            : 'tue-pham';
 
 // JSON-LD Article Schema
 const articleSchemaType = type === 'news' ? 'NewsArticle' : 'TechArticle';
@@ -321,6 +328,14 @@ const schemaObj = {
 
   .article-main {
     max-width: var(--prose-max);
+    min-width: 0;
+    width: 100%;
+  }
+
+  .article-sidebar {
+    position: relative;
+    min-width: 0;
+    width: 100%;
   }
 
   .article-tags {
@@ -367,9 +382,6 @@ const schemaObj = {
   }
 
   /* Sidebar */
-  .article-sidebar {
-    position: relative;
-  }
 
   .sticky-toc-inner {
     position: sticky;
@@ -413,6 +425,10 @@ const schemaObj = {
 
   .toc-nav a {
     color: var(--text-secondary);
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-block: 4px;
   }
 
   .toc-nav a:hover {
@@ -486,7 +502,29 @@ const schemaObj = {
     tocNav.appendChild(ul);
   }
 
+  function wrapProseTables() {
+    const prose = document.querySelector('.article-prose');
+    if (!prose) return;
+    prose.querySelectorAll('table').forEach((table) => {
+      if (table.parentElement?.classList.contains('table-scroll-wrap')) return;
+      const wrapper = document.createElement('div');
+      wrapper.className = 'table-scroll-wrap';
+
+      const hint = document.createElement('p');
+      hint.className = 'table-scroll-hint';
+      hint.innerHTML = '<i class="bi bi-arrows-expand"></i> Vuốt ngang để xem đầy đủ bảng so sánh';
+
+      table.parentNode?.insertBefore(wrapper, table);
+      wrapper.appendChild(table);
+      wrapper.parentNode?.insertBefore(hint, wrapper);
+    });
+  }
+
   buildTOC();
-  document.addEventListener('astro:page-load', buildTOC);
+  wrapProseTables();
+  document.addEventListener('astro:page-load', () => {
+    buildTOC();
+    wrapProseTables();
+  });
 </script>
 
