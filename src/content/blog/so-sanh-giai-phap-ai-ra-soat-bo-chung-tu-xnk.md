@@ -5,7 +5,7 @@ description: Phân tích nỗi đau rà soát bộ chứng từ XNK, điểm mù
 publishDate: '2026-12-05'
 updatedDate: '2026-12-07'
 category: Ứng Dụng AI Trong XNK
-headlinePhoto: /media/mda-xnk-ai-916-2.webp
+headlinePhoto: /media/mda-xnk-ai-9.webp
 headlinePhotoAlt: Chuyên viên XNK rà soát bộ chứng từ với lớp Local AI che PII và
   quy trình Human-in-the-Loop
 headlinePhotoCaption: Chuyên mục Ứng Dụng AI Trong XNK — MDA Agro-Export Hub
