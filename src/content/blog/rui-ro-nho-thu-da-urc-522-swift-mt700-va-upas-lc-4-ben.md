@@ -4,7 +4,7 @@ description: Phân tích rủi ro nhờ thu D/A theo URC 522, 8 trường SWIFT 
   theo UCP 600 / ISBP 745 và đòn bẩy UPAS L/C 4 bên giúp bên bán thu tiền ngay.
 publishDate: '2026-12-15'
 category: Chứng Từ & Pháp Lý XNK
-headlinePhoto: /media/mda-xnk-ai-6.webp
+headlinePhoto: /media/feature-mda-03-da-urc522-upas-lc.webp
 headlinePhotoAlt: Chuyên gia XNK rà soát điện SWIFT MT700 và cấu trúc thanh toán UPAS
   L/C 4 bên
 headlinePhotoCaption: Chuyên mục Chứng Từ & Pháp Lý XNK — MDA Agro-Export Hub
