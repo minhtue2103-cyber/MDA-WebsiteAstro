@@ -37,6 +37,6 @@ jobs:
           set net:reconnect-interval-base 5
           set net:timeout 60
           user "$FTP_USERNAME" "$FTP_PASSWORD"
-          mirror -R --delete --parallel=1 --exclude-glob .htaccess --exclude-glob .well-known/** --verbose ./dist/ ./
+          mirror -R --delete --ignore-time --no-perms --parallel=1 --exclude-glob .htaccess --exclude-glob .well-known/** --exclude-glob "**/.in.*" --verbose ./dist/ ./
           quit
           EOF
