@@ -87,10 +87,6 @@ Nếu buộc phải dùng nhờ thu với khách quen, hãy nhớ Điều 7 URC 
 
 *Xem video ngắn Tập #03 ở đầu bài hoặc đối chiếu thêm quy trình kiểm tra chứng từ L/C tại [bài hướng dẫn đọc điện SWIFT MT700](/blog/doc-dien-swift-mt700-va-ai-kiem-tra-bat-hop-le-lc).*
 
-- *Căn cứ thực chứng:*,
-
-- *Căn cứ thực chứng:*,
-
 ## Tám trường tử huyệt trên điện thư tín dụng cần rà soát ngay ngày đầu tiên
 
 Chuyển sang làm L/C nghĩa là có ngân hàng phát hành đứng ra cam kết trả tiền nếu bộ chứng từ xuất trình phù hợp với các điều khoản của L/C theo UCP 600 và tập quán ngân hàng tiêu chuẩn quốc tế ISBP 745. Tuy nhiên, trên thực tế vận hành, rất nhiều nhân sự chứng từ nhận điện SWIFT MT700 về chỉ lướt nhanh phần tên hàng và số lượng chứng từ, bỏ qua những mốc điều kiện gài bẫy khiến ngân hàng có quyền từ chối thanh toán.
@@ -110,10 +106,6 @@ Ngay khi nhận bản nháp L/C, anh chị cần kiểm tra tuần tự tám tr�
 
 Chỉ cần một lỗi nhỏ như để người mua giữ quyền chấp nhận chứng từ ở Field 42C hoặc cài điều kiện phụ trong Field 47A, L/C gần như mất tác dụng bảo lãnh và biến thành giao dịch phụ thuộc thiện chí của bên mua. Vì vậy, nguyên tắc làm nghề là luôn yêu cầu đối tác gửi bản nháp MT700 để rà soát và tu chỉnh xong trước khi cho hàng rời cảng.
 
-- *Căn cứ thực chứng:*,
-
-- *Căn cứ thực chứng:*,
-
 ## Cách dùng thư tín dụng trả chậm thanh toán ngay bốn bên để thu tiền liền tay
 
 Bài toán khó nhất khi đàm phán đơn hàng nông sản với khách hàng quốc tế là bên mua luôn muốn trả chậm 90 ngày để xoay vòng vốn, còn bên bán tại Việt Nam lại cần thu tiền ngay để trả tiền hàng cho nhà vườn và xưởng đóng gói. Nếu ép khách trả ngay bằng T/T hoặc Sight L/C thông thường thì dễ mất đơn hàng, nhưng nếu nhượng bộ sang D/A 90 ngày thì rủi ro mất vốn quá cao.
@@ -127,10 +119,6 @@ Cơ chế vận hành của UPAS L/C bốn bên diễn ra rất sòng phẳng nh
 
 Nhờ cơ chế này, doanh nghiệp xuất khẩu vừa giải quyết được bài toán dòng tiền ngay lập tức, vừa loại bỏ rủi ro tín dụng của người mua nhờ cam kết thanh toán từ ngân hàng phát hành. Anh chị có thể kết hợp thêm [quy trình kiểm tra chéo bộ chứng từ trước khi nộp ngân hàng](/blog/so-sanh-giai-phap-ai-ra-soat-bo-chung-tu-xnk) để bảo đảm bộ chứng từ UPAS L/C đạt chuẩn ngay lần xuất trình đầu tiên.
 
-- *Căn cứ thực chứng:*,
-
-- *Căn cứ thực chứng:*,
-
 ## Ba nguyên tắc chốt hợp đồng ngoại thương khi chuyển từ nhờ thu sang thư tín dụng trả chậm thanh toán ngay
 
 Nắm được lý thuyết là một chuyện, nhưng để giao dịch UPAS L/C chạy mượt ngoài thực tế, anh chị cần khóa chặt ba điểm sau ngay từ lúc soạn hợp đồng ngoại thương:
@@ -142,10 +130,6 @@ Thứ hai, kiểm tra kỹ cách diễn đạt điều khoản thanh toán trên
 Thứ ba, chuẩn hóa quy trình kiểm tra chứng từ nội bộ trước khi tàu chạy. Vì ngân hàng tài trợ chỉ giải ngân ngay khi bộ chứng từ sạch lỗi theo UCP 600 và ISBP 745, chỉ một sai sót nhỏ ở Field 45A hay Field 46A cũng đủ làm chậm dòng tiền nhiều ngày và phát sinh phí bất hợp lệ không đáng có.
 
 Làm xuất nhập khẩu bền vững không phải là đánh cược vào lời hứa trả tiền của đối tác qua D/A, mà là dùng đúng công cụ tài chính thương mại để bảo vệ biên lợi nhuận cho doanh nghiệp mình.
-
-- *Căn cứ thực chứng:*,
-
-- *Căn cứ thực chứng:*,
 
 ---
 
