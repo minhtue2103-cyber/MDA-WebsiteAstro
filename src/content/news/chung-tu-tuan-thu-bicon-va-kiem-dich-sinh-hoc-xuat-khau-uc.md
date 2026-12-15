@@ -1,9 +1,11 @@
 ---
 title: Chứng từ BICON và kiểm dịch sinh học xuất khẩu trái cây sang Úc
-description: Xuất khẩu trái cây sang Úc theo chuẩn BICON cần Giấy kiểm dịch thực vật kèm Additional Declarations (VHT/Chiếu xạ) hoặc Tuyên bố nhà sản xuất, khớp mã PUC/PHC.
-publishDate: 2026-11-13
+description: Xuất khẩu trái cây sang Úc theo chuẩn BICON cần Giấy kiểm dịch thực vật
+  kèm Additional Declarations (VHT/Chiếu xạ) hoặc Tuyên bố nhà sản xuất, khớp mã PUC/PHC.
+publishDate: '2026-11-13'
 headlinePhoto: /media/asian-female-farmer-see-growth-pineapple-farm-agricultural-industry-agriculture-business-concept.webp
-headlinePhotoAlt: "Hình ảnh minh họa cho bài viết: Chứng từ BICON và kiểm dịch sinh học xuất khẩu trái cây sang Úc"
+headlinePhotoAlt: 'Hình ảnh minh họa cho bài viết: Chứng từ BICON và kiểm dịch sinh
+  học xuất khẩu trái cây sang Úc'
 headlinePhotoCaption: Chuyên mục Chứng Từ & Pháp Lý XNK — MDA Agro-Export Hub
 author: Ban Pháp Lý & Tuân Thủ Hải Quan MDA
 featured: true
@@ -52,16 +54,8 @@ Bên cạnh hồ sơ giấy tờ, DAFF không nhân nhượng đối với tiêu
 2. **Đối chiếu chéo trọn bộ chứng từ:** Đặt song song Hóa đơn thương mại (**Invoice**), Phiếu đóng gói (**Packing List**), Vận đơn (**B/L**), Giấy chứng nhận xuất xứ (**C/O**) và **Phyto** để rà khớp từng mã cơ sở, số seal và trọng lượng, đồng thời cập nhật [quy định HS Code và tuân thủ hải quan](/blog/cap-nhat-quy-dinh-hs-code-va-chinh-sach-thue-xnk).
 3. **Kiểm nghiệm độc lập khi cần thiết:** Thực hiện kiểm tra mẫu qua bên thứ ba như **SGS** hoặc **Eurofins** để xác nhận các chỉ tiêu hóa học và sinh học trước khi truyền tờ khai hải quan.
 
-| Tiêu chí quản lý của DAFF | Trái cây tươi (Fresh Fruit) | Trái cây chế biến (Processed Fruit) |
-| :--- | :--- | :--- |
-| Trọng tâm kiểm soát | Kiểm soát sinh vật gây hại (Pest control) | Xác minh quy trình chế biến (Process verification) |
-| Hồ sơ cốt lõi | Giấy kiểm dịch thực vật (PPD), mã cơ sở xử lý VHT/Chiếu xạ | Tuyên bố nhà sản xuất chứng minh ngưỡng nhiệt và độ ẩm |
-| Kiểm tra tại đích | Lấy mẫu của PPD và kiểm tra vật lý khi hàng cập cảng Úc | Thông quan nhanh hơn nếu chứng minh diệt sạch hạt giống, đất và vi sinh vật sống |
+| Tiêu chí quản lý của DAFF | Trái cây tươi (Fresh Fruit) | Trái cây chế biến (Processed Fruit) | |:--- |:--- |:--- | | Trọng tâm kiểm soát | Kiểm soát sinh vật gây hại (Pest control) | Xác minh quy trình chế biến (Process verification) | | Hồ sơ cốt lõi | Giấy kiểm dịch thực vật (PPD), mã cơ sở xử lý VHT/Chiếu xạ | Tuyên bố nhà sản xuất chứng minh ngưỡng nhiệt và độ ẩm | | Kiểm tra tại đích | Lấy mẫu của PPD và kiểm tra vật lý khi hàng cập cảng Úc | Thông quan nhanh hơn nếu chứng minh diệt sạch hạt giống, đất và vi sinh vật sống |
 
 ---
 
 Trước lô hàng tiếp theo sang Úc, hãy xin sớm giấy phép BICON từ buyer trước 3–5 ngày và đối chiếu khớp từng ký tự mã PUC, PHC, số seal giữa Phyto, Packing List và B/L.
-
-## Tài liệu & Nguồn tham khảo
-
-- [Understanding AI Trust Layers: Core Principles and Implementation | Adlib News](https://www.adlibsoftware.com/news/ai-trust-layer)

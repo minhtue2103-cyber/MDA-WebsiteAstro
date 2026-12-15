@@ -1,52 +1,85 @@
 ---
 title: Viết AI Prompt ba lớp tra cứu HS Code nông sản chuẩn xác
-description: Hướng dẫn viết AI Prompt 3 lớp tra cứu HS Code nông sản chuẩn Thông tư 85/2026/TT-BTC, so sánh ECUS với Local RAG và phối hợp đại lý hải quan an toàn.
-publishDate: 2026-11-26
+description: Hướng dẫn viết AI Prompt 3 lớp tra cứu HS Code nông sản chuẩn Thông tư
+  85/2026/TT-BTC, so sánh ECUS với Local RAG và phối hợp đại lý hải quan an toàn.
+publishDate: '2026-11-26'
 category: Ứng Dụng AI Trong XNK
 headlinePhoto: /media/mda-xnk-ai-17.webp
-headlinePhotoAlt: Nhân viên chứng từ nông sản dùng AI Prompt ba lớp và phần mềm ECUS tra cứu mã HS Code
+headlinePhotoAlt: Nhân viên chứng từ nông sản dùng AI Prompt ba lớp và phần mềm ECUS
+  tra cứu mã HS Code
 headlinePhotoCaption: Chuyên mục Ứng Dụng AI Trong XNK — MDA Agro-Export Hub
 author: Ms Jen Phạm (Nhung Phạm)
 readingTime: 7 phút đọc
 tags:
-  - HS Code
-  - AI Prompt 3 lớp
-  - ECUS
-  - Local RAG
-  - Thông tư 85/2026/TT-BTC
+- HS Code
+- AI Prompt 3 lớp
+- ECUS
+- Local RAG
+- Thông tư 85/2026/TT-BTC
 faqSchema:
-  - question: Cách viết AI prompt 3 lớp tra cứu HS Code chính xác cho nhân viên chứng từ mà không lo AI bị ảo giác là gì?
-    answer: Để viết AI Prompt 3 lớp tra cứu HS Code chống ảo giác, lớp 1 phải khóa vai trò chuyên viên phân loại theo Thông tư 85/2026/TT-BTC; lớp 2 cung cấp mô tả kỹ thuật đầy đủ của hàng hóa (bản chất, thành phần, công dụng, quy cách chế biến chứ không dùng tên thương mại); lớp 3 yêu cầu AI chỉ trích xuất mã HS từ kho dữ liệu biểu thuế Local RAG kèm trích dẫn chú giải chương/nhóm và cảnh báo để con người kiểm tra lại trên ECUS.
-  - question: So sánh tra cứu HS Code thủ công bằng phần mềm truyền thống (ECUS) và phân loại HS Code tự động bằng AI/Python RAG cho doanh nghiệp XNK?
-    answer: Tra cứu thủ công trên phần mềm ECUS và lật sổ biểu thuế đảm bảo căn cứ pháp lý nhưng tốn nhiều thời gian khi danh mục hàng nông sản đa dạng; trong khi AI/Python RAG giúp khoanh vùng nhanh nhóm 2–4 chữ số (>90% ở cấp chương) kèm trích dẫn chú giải trong vài giây. Tuy nhiên ở cấp 6–8 chữ số, AI vẫn dễ nhầm lẫn giữa các mã gần nhau nên phải kết hợp AI gợi ý nhanh và chuyên viên đối chiếu lại trên ECUS.
-  - question: So sánh hiệu quả giữa tự dùng AI tra cứu HS Code và soát chứng từ nội bộ so với thuê dịch vụ đại lý khai thuê hải quan cho SME?
-    answer: "Tự dùng AI nội bộ giúp doanh nghiệp chủ động hồ sơ kỹ thuật theo Thông tư 85/2026/TT-BTC và xử lý nhanh 80% mã hàng phổ thông với chi phí thấp, nhưng không thay thế được trách nhiệm pháp lý. Với các mặt hàng nông sản chế biến phức tạp hoặc có nguy cơ tranh chấp thuế suất, doanh nghiệp SME nên kết hợp mô hình Hybrid: dùng AI RAG sơ duyệt nội bộ, sau đó tham vấn đại lý khai thuê hải quan hoặc xin xác định trước mã số theo Điều 18 Luật Hải quan."
-  - question: Thông tư 85/2026/TT-BTC yêu cầu doanh nghiệp xuất nhập khẩu chuẩn bị hồ sơ kỹ thuật gì để giải trình mã HS Code?
-    answer: Từ ngày 15/09/2026, Thông tư 85/2026/TT-BTC (thay thế Thông tư 14/2015 và 17/2021) yêu cầu doanh nghiệp phải xây dựng cơ sở dữ liệu hồ sơ kỹ thuật cho từng nhóm sản phẩm ngay từ đầu, đối chiếu với Danh mục hàng hóa XNK Việt Nam, Chú giải HS của WCO và Chú giải bổ sung AHTN để làm căn cứ giải trình khi kiểm tra sau thông quan.
-  - question: Doanh nghiệp xuất khẩu nông sản áp dụng AI như thế nào để tự động hóa tra cứu và rà soát mã HS Code nhất quán?
-    answer: Doanh nghiệp xuất khẩu nông sản (trái cây tươi/sấy, gạo, thủy sản) xây dựng thư viện mô tả kỹ thuật sản phẩm (độ ẩm, quy cách sơ chế, đóng gói) đưa vào hệ thống Local RAG kết nối Biểu thuế XNK Việt Nam và Chú giải HS, giúp đề xuất mã HS nhất quán cho từng SKU và ngăn ngừa tình trạng mỗi nhân viên áp một mã khác nhau trên tờ khai và C/O.
+- question: Cách viết AI prompt 3 lớp tra cứu HS Code chính xác cho nhân viên chứng
+    từ mà không lo AI bị ảo giác là gì?
+  answer: Để viết AI Prompt 3 lớp tra cứu HS Code chống ảo giác, lớp 1 phải khóa vai
+    trò chuyên viên phân loại theo Thông tư 85/2026/TT-BTC; lớp 2 cung cấp mô tả kỹ
+    thuật đầy đủ của hàng hóa (bản chất, thành phần, công dụng, quy cách chế biến
+    chứ không dùng tên thương mại); lớp 3 yêu cầu AI chỉ trích xuất mã HS từ kho dữ
+    liệu biểu thuế Local RAG kèm trích dẫn chú giải chương/nhóm và cảnh báo để con
+    người kiểm tra lại trên ECUS.
+- question: So sánh tra cứu HS Code thủ công bằng phần mềm truyền thống (ECUS) và
+    phân loại HS Code tự động bằng AI/Python RAG cho doanh nghiệp XNK?
+  answer: Tra cứu thủ công trên phần mềm ECUS và lật sổ biểu thuế đảm bảo căn cứ pháp
+    lý nhưng tốn nhiều thời gian khi danh mục hàng nông sản đa dạng; trong khi AI/Python
+    RAG giúp khoanh vùng nhanh nhóm 2–4 chữ số (>90% ở cấp chương) kèm trích dẫn chú
+    giải trong vài giây. Tuy nhiên ở cấp 6–8 chữ số, AI vẫn dễ nhầm lẫn giữa các mã
+    gần nhau nên phải kết hợp AI gợi ý nhanh và chuyên viên đối chiếu lại trên ECUS.
+- question: So sánh hiệu quả giữa tự dùng AI tra cứu HS Code và soát chứng từ nội
+    bộ so với thuê dịch vụ đại lý khai thuê hải quan cho SME?
+  answer: 'Tự dùng AI nội bộ giúp doanh nghiệp chủ động hồ sơ kỹ thuật theo Thông
+    tư 85/2026/TT-BTC và xử lý nhanh 80% mã hàng phổ thông với chi phí thấp, nhưng
+    không thay thế được trách nhiệm pháp lý. Với các mặt hàng nông sản chế biến phức
+    tạp hoặc có nguy cơ tranh chấp thuế suất, doanh nghiệp SME nên kết hợp mô hình
+    Hybrid: dùng AI RAG sơ duyệt nội bộ, sau đó tham vấn đại lý khai thuê hải quan
+    hoặc xin xác định trước mã số theo Điều 18 Luật Hải quan.'
+- question: Thông tư 85/2026/TT-BTC yêu cầu doanh nghiệp xuất nhập khẩu chuẩn bị hồ
+    sơ kỹ thuật gì để giải trình mã HS Code?
+  answer: Từ ngày 15/09/2026, Thông tư 85/2026/TT-BTC (thay thế Thông tư 14/2015 và
+    17/2021) yêu cầu doanh nghiệp phải xây dựng cơ sở dữ liệu hồ sơ kỹ thuật cho từng
+    nhóm sản phẩm ngay từ đầu, đối chiếu với Danh mục hàng hóa XNK Việt Nam, Chú giải
+    HS của WCO và Chú giải bổ sung AHTN để làm căn cứ giải trình khi kiểm tra sau
+    thông quan.
+- question: Doanh nghiệp xuất khẩu nông sản áp dụng AI như thế nào để tự động hóa
+    tra cứu và rà soát mã HS Code nhất quán?
+  answer: Doanh nghiệp xuất khẩu nông sản (trái cây tươi/sấy, gạo, thủy sản) xây dựng
+    thư viện mô tả kỹ thuật sản phẩm (độ ẩm, quy cách sơ chế, đóng gói) đưa vào hệ
+    thống Local RAG kết nối Biểu thuế XNK Việt Nam và Chú giải HS, giúp đề xuất mã
+    HS nhất quán cho từng SKU và ngăn ngừa tình trạng mỗi nhân viên áp một mã khác
+    nhau trên tờ khai và C/O.
 sources:
-  - title: HS Codes in the US
-    url: https://www.reddit.com/r/logistics/comments/1sm3soq/hs_codes_in_the_us/
-  - title: "Cẩm Nang Thủ Tục Hải Quan 2026: Quy Trình, Hồ Sơ, Thuế, Phạt"
-    url: https://vantaianpha.vn/cam-nang-thu-tuc-hai-quan
-  - title: "Công văn 7594/TCHQ-PC Thực hiện NĐ 128/2020/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực hải quan : Văn bản pháp luật"
-    url: https://vbpl.ts24.com.vn/support/solutions/articles/16000117182-c%C3%B4ng-v%C4%83n-7594-tchq-pc-th%E1%BB%B1c-hi%E1%BB%87n-n%C4%91-128-2020-n%C4%91-cp-v%E1%BB%81-x%E1%BB%AD-ph%E1%BA%A1t-vi-ph%E1%BA%A1m-h%C3%A0nh-ch%C3%ADnh-trong-l%C4%A9nh-v%E1%BB%B1c-h%E1%BA%A3i-qu
-  - title: "Thông tư 85/2026/TT-BTC: Phân loại hàng hóa không còn chỉ là xác định ..."
-    url: https://doanhnghiephoinhap.vn/thong-tu-852026tt-btc-phan-loai-hang-hoa-khong-con-chi-la-xac-dinh-ma-hs-trong-hoat-dong-xuat-nhap-khau-145093.html
-  - title: Classification of Import and Export Goods Under Circular 85/2026/TT ...
-    url: https://aresvietnam.vn/en/classification-of-import-and-export-goods-under-circular-85-2026-tt-btc
-  - title: A review of machine learning, deep learning and large language model based harmonized system code classification techniques for import and export commodities | Discover Computing | Springer Nature Link
-    url: https://link.springer.com/article/10.1007/s10791-026-10428-y
-  - title: "Attribution Techniques for Mitigating Hallucinated Information in RAG Systems: A Survey"
-    url: https://arxiv.org/html/2601.19927v1
-  - title: "RAG hallucination: What is it and how to avoid it"
-    url: https://www.k2view.com/blog/rag-hallucination
+- title: HS Codes in the US
+  url: https://www.reddit.com/r/logistics/comments/1sm3soq/hs_codes_in_the_us/
+- title: 'Cẩm Nang Thủ Tục Hải Quan 2026: Quy Trình, Hồ Sơ, Thuế, Phạt'
+  url: https://vantaianpha.vn/cam-nang-thu-tuc-hai-quan
+- title: 'Công văn 7594/TCHQ-PC Thực hiện NĐ 128/2020/NĐ-CP về xử phạt vi phạm hành
+    chính trong lĩnh vực hải quan : Văn bản pháp luật'
+  url: https://vbpl.ts24.com.vn/support/solutions/articles/16000117182-c%C3%B4ng-v%C4%83n-7594-tchq-pc-th%E1%BB%B1c-hi%E1%BB%87n-n%C4%91-128-2020-n%C4%91-cp-v%E1%BB%81-x%E1%BB%AD-ph%E1%BA%A1t-vi-ph%E1%BA%A1m-h%C3%A0nh-ch%C3%ADnh-trong-l%C4%A9nh-v%E1%BB%B1c-h%E1%BA%A3i-qu
+- title: 'Thông tư 85/2026/TT-BTC: Phân loại hàng hóa không còn chỉ là xác định ...'
+  url: https://doanhnghiephoinhap.vn/thong-tu-852026tt-btc-phan-loai-hang-hoa-khong-con-chi-la-xac-dinh-ma-hs-trong-hoat-dong-xuat-nhap-khau-145093.html
+- title: Classification of Import and Export Goods Under Circular 85/2026/TT ...
+  url: https://aresvietnam.vn/en/classification-of-import-and-export-goods-under-circular-85-2026-tt-btc
+- title: A review of machine learning, deep learning and large language model based
+    harmonized system code classification techniques for import and export commodities
+    | Discover Computing | Springer Nature Link
+  url: https://link.springer.com/article/10.1007/s10791-026-10428-y
+- title: 'Attribution Techniques for Mitigating Hallucinated Information in RAG Systems:
+    A Survey'
+  url: https://arxiv.org/html/2601.19927v1
+- title: 'RAG hallucination: What is it and how to avoid it'
+  url: https://www.k2view.com/blog/rag-hallucination
 ---
 
 > **Bạn có biết**
 > 
-> Hướng dẫn viết AI Prompt 3 lớp tra cứu HS Code chuẩn Thông tư 85/2026/TT-BTC, so sánh ECUS với Local RAG và phối hợp đại lý hải quan an toàn.
+> Hướng dẫn viết AI Prompt 3 lớp tra cứu HS Code nông sản chuẩn Thông tư 85/2026/TT-BTC, so sánh ECUS với Local RAG và phối hợp đại lý hải quan an toàn.
 > 
 > - Dùng các công cụ AI không kiểm soát để tra mã HS từ tên thương mại dễ khiến AI bịa ra mã không tồn tại, trong khi phân loại cấp 6 đến 8 chữ số đòi hỏi mô tả kỹ thuật chuẩn xác.
 > - Cấu trúc Master Prompt năm thành phần gồm ROLE, TASK, CONTEXT, FORMAT và CONSTRAINT khóa chặt vai trò theo Thông tư 85/2026/TT-BTC và ép AI cảnh báo thiếu dữ liệu thay vì bịa mã HS.

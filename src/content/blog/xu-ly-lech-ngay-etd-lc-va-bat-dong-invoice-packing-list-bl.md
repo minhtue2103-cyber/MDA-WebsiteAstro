@@ -1,41 +1,63 @@
 ---
 title: Xử lý lệch ngày ETD sát hạn L/C và bất đồng bộ chứng từ
-description: Hướng dẫn thực chiến xử lý lệch ngày ETD vượt Field 44C, bất đồng số liệu Invoice–Packing List–B/L theo UCP 600 và khắc phục lỗi AI OCR đọc file PDF scan mờ.
-publishDate: 2026-11-26
+description: Hướng dẫn thực chiến xử lý lệch ngày ETD vượt Field 44C, bất đồng số
+  liệu Invoice–Packing List–B/L theo UCP 600 và khắc phục lỗi AI OCR đọc file PDF
+  scan mờ.
+publishDate: '2026-11-26'
 category: Chứng Từ & Pháp Lý XNK
 headlinePhoto: /media/mda-xnk-ai-14.webp
-headlinePhotoAlt: Nhân viên chứng từ xử lý sự cố lệch ngày ETD sát hạn L/C và đối chiếu Invoice Packing List B/L
+headlinePhotoAlt: Nhân viên chứng từ xử lý sự cố lệch ngày ETD sát hạn L/C và đối
+  chiếu Invoice Packing List B/L
 headlinePhotoCaption: Chuyên mục Chứng Từ & Pháp Lý XNK — MDA Agro-Export Hub
 author: Ms Jen Phạm (Nhung Phạm)
 readingTime: 7 phút đọc
 tags:
-  - ETD/ETA
-  - Bất hợp lệ L/C
-  - UCP 600
-  - ISBP 821
-  - PDF Scan mờ
+- ETD/ETA
+- Bất hợp lệ L/C
+- UCP 600
+- ISBP 821
+- PDF Scan mờ
 faqSchema:
-  - question: Làm thế nào để xử lý và phòng ngừa các lỗi bất đồng L/C khắt khe (chính tả, ngày tháng) và mâu thuẫn giữa Invoice và Packing List?
-    answer: Theo UCP 600 Điều 14(d), dữ liệu giữa các chứng từ không bắt buộc giống hệt từng chữ nhưng tuyệt đối không được xung đột (như Packing List ghi 1.200 thùng còn B/L ghi 1.180 thùng). Riêng lỗi đánh máy không đổi nghĩa được miễn trừ theo ISBP 821. Để phòng ngừa, cần đối chiếu lại toàn bộ trọng lượng, số khối thực tế tại kho bãi trước giờ cut-off để cập nhật kịp Commercial Invoice và Packing List trước khi chốt B/L.
-  - question: Cách xử lý gấp sự cố sai lệch ngày ETD/ETA sát hạn L/C (Field 44C) và lỗi AI OCR không đọc được file PDF scan mờ?
-    answer: "Nếu ngày tàu chạy thực tế trên B/L trễ hơn Field 44C, lỗi này không thể tự sửa chứng từ mà phải chọn một trong hai hướng: thương lượng tu chỉnh L/C trước khi giao hàng (mất 5–10 ngày) hoặc xin người mua ký chấp nhận bỏ qua bất hợp lệ (Waiver) nếu hàng đã lên tàu. Đối với file PDF scan mờ khiến AI OCR nhận diện sai, cần áp dụng bước tiền xử lý ảnh (làm nét, căn thẳng trang) và bắt buộc đối chiếu lại bằng mắt ở các trường số liệu trọng yếu."
-  - question: Khi bị ngân hàng gửi thông báo từ chối chứng từ L/C, doanh nghiệp xuất khẩu có những phương án xử lý nào trong 5 ngày làm việc?
-    answer: "Theo UCP 600, ngân hàng có tối đa 5 ngày làm việc để kiểm tra và gửi 1 thông báo từ chối liệt kê toàn bộ lỗi. Doanh nghiệp có 3 phương án: (1) Xin người mua ký Waiver bỏ qua lỗi (không mất phí tu chỉnh, 2–3 ngày nếu lỗi nhỏ); (2) Sửa và tái xuất trình bộ chứng từ mới nếu lỗi sửa được và còn hạn Field 31D/48 (mất phí tái xuất trình); (3) Đề nghị người mua mở tu chỉnh L/C nếu lỗi liên quan đến lịch tàu hoặc điều khoản bất khả kháng."
+- question: Làm thế nào để xử lý và phòng ngừa các lỗi bất đồng L/C khắt khe (chính
+    tả, ngày tháng) và mâu thuẫn giữa Invoice và Packing List?
+  answer: Theo UCP 600 Điều 14(d), dữ liệu giữa các chứng từ không bắt buộc giống
+    hệt từng chữ nhưng tuyệt đối không được xung đột (như Packing List ghi 1.200 thùng
+    còn B/L ghi 1.180 thùng). Riêng lỗi đánh máy không đổi nghĩa được miễn trừ theo
+    ISBP 821. Để phòng ngừa, cần đối chiếu lại toàn bộ trọng lượng, số khối thực tế
+    tại kho bãi trước giờ cut-off để cập nhật kịp Commercial Invoice và Packing List
+    trước khi chốt B/L.
+- question: Cách xử lý gấp sự cố sai lệch ngày ETD/ETA sát hạn L/C (Field 44C) và
+    lỗi AI OCR không đọc được file PDF scan mờ?
+  answer: 'Nếu ngày tàu chạy thực tế trên B/L trễ hơn Field 44C, lỗi này không thể
+    tự sửa chứng từ mà phải chọn một trong hai hướng: thương lượng tu chỉnh L/C trước
+    khi giao hàng (mất 5–10 ngày) hoặc xin người mua ký chấp nhận bỏ qua bất hợp lệ
+    (Waiver) nếu hàng đã lên tàu. Đối với file PDF scan mờ khiến AI OCR nhận diện
+    sai, cần áp dụng bước tiền xử lý ảnh (làm nét, căn thẳng trang) và bắt buộc đối
+    chiếu lại bằng mắt ở các trường số liệu trọng yếu.'
+- question: Khi bị ngân hàng gửi thông báo từ chối chứng từ L/C, doanh nghiệp xuất
+    khẩu có những phương án xử lý nào trong 5 ngày làm việc?
+  answer: 'Theo UCP 600, ngân hàng có tối đa 5 ngày làm việc để kiểm tra và gửi 1
+    thông báo từ chối liệt kê toàn bộ lỗi. Doanh nghiệp có 3 phương án: (1) Xin người
+    mua ký Waiver bỏ qua lỗi (không mất phí tu chỉnh, 2–3 ngày nếu lỗi nhỏ); (2) Sửa
+    và tái xuất trình bộ chứng từ mới nếu lỗi sửa được và còn hạn Field 31D/48 (mất
+    phí tái xuất trình); (3) Đề nghị người mua mở tu chỉnh L/C nếu lỗi liên quan đến
+    lịch tàu hoặc điều khoản bất khả kháng.'
 sources:
-  - title: Common LC Discrepancies and How to Avoid Them
-    url: https://voyagecover.com/guides/common-letter-of-credit-discrepancies-how-to-avoid
-  - title: "Letter of Credit Discrepancies: The Common UCP 600 Errors and How to Avoid Them — Specie"
-    url: https://www.specie.finance/blogs/letter-of-credit-discrepancies
-  - title: "Discrepancy Letter of Credit: Definition & Resolution in 2026"
-    url: https://docshipper.com/glossary/discrepancy-letter-credit-definition-logistics
-  - title: Can Document Compliance Be Automated in Trade Finance? | Cleareye.ai
-    url: https://cleareye.ai/can-document-compliance-be-automated-in-trade-finance-a-practical-guide-for-banks
-  - title: What Is Trade Finance Automation? (Letters of Credit, Bank Guarantees)
-    url: https://www.finantrix.com/articles/what-is-trade-finance-automation-letters-of-credit-bank-guarantees
-  - title: Commerical Invoice and Packing List Responsibility
-    url: https://www.reddit.com/r/logistics/comments/ta9p1e/commerical_invoice_and_packing_list_responsibility/
-  - title: "Customs brokers/exporters: what doc mistakes actually cost you the most?"
-    url: https://www.reddit.com/r/logistics/comments/1pplc94/customs_brokersexporters_what_doc_mistakes/
+- title: Common LC Discrepancies and How to Avoid Them
+  url: https://voyagecover.com/guides/common-letter-of-credit-discrepancies-how-to-avoid
+- title: 'Letter of Credit Discrepancies: The Common UCP 600 Errors and How to Avoid
+    Them — Specie'
+  url: https://www.specie.finance/blogs/letter-of-credit-discrepancies
+- title: 'Discrepancy Letter of Credit: Definition & Resolution in 2026'
+  url: https://docshipper.com/glossary/discrepancy-letter-credit-definition-logistics
+- title: Can Document Compliance Be Automated in Trade Finance? | Cleareye.ai
+  url: https://cleareye.ai/can-document-compliance-be-automated-in-trade-finance-a-practical-guide-for-banks
+- title: What Is Trade Finance Automation? (Letters of Credit, Bank Guarantees)
+  url: https://www.finantrix.com/articles/what-is-trade-finance-automation-letters-of-credit-bank-guarantees
+- title: Commerical Invoice and Packing List Responsibility
+  url: https://www.reddit.com/r/logistics/comments/ta9p1e/commerical_invoice_and_packing_list_responsibility/
+- title: 'Customs brokers/exporters: what doc mistakes actually cost you the most?'
+  url: https://www.reddit.com/r/logistics/comments/1pplc94/customs_brokersexporters_what_doc_mistakes/
 ---
 
 > **Bạn có biết**

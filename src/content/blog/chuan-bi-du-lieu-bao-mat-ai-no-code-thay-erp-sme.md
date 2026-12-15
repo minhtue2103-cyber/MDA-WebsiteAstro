@@ -1,36 +1,46 @@
 ---
 title: Ba chốt chặn dữ liệu và bảo mật SME phải khóa trước khi dùng AI
-description: Trước khi dùng AI xử lý chứng từ thay một phần ERP, SME cần chuẩn hóa mã SKU, chặn lỗi thiếu dòng, dựng Data Masking che giá FOB/CIF và dùng Enterprise API.
-publishDate: 2026-11-13
-updatedDate: 2026-11-18
+description: Trước khi dùng AI xử lý chứng từ thay một phần ERP, SME cần chuẩn hóa
+  mã SKU, chặn lỗi thiếu dòng, dựng Data Masking che giá FOB/CIF và dùng Enterprise
+  API.
+publishDate: '2026-11-13'
+updatedDate: '2026-11-18'
 category: Ứng Dụng AI Trong XNK
 headlinePhoto: /media/mda-xnk-ai-2.webp
-headlinePhotoAlt: "Hình ảnh minh họa cho bài viết: Ba chốt chặn dữ liệu và bảo mật SME phải khóa trước khi dùng AI"
+headlinePhotoAlt: 'Hình ảnh minh họa cho bài viết: Ba chốt chặn dữ liệu và bảo mật
+  SME phải khóa trước khi dùng AI'
 headlinePhotoCaption: Chuyên mục Ứng Dụng AI Trong XNK — MDA Agro-Export Hub
 author: Ms Jen Phạm (Nhung Phạm)
 readingTime: 7 phút đọc
 tags:
-  - kinship/content
-  - chuan-hoa-du-lieu
-  - data-masking
-  - zero-data-retention
-  - ai-no-code
+- kinship/content
+- chuan-hoa-du-lieu
+- data-masking
+- zero-data-retention
+- ai-no-code
 faqSchema:
-  - question: Doanh nghiệp SME cần chuẩn bị điều kiện dữ liệu và bảo mật gì trước khi triển khai AI No-Code thay thế một phần ERP?
-    answer: Doanh nghiệp cần chuẩn hóa bộ mã SKU và danh mục khách hàng (Master Data), thiết lập quy ước coi các trường null từ OCR là tín hiệu cần duyệt tay (Human-in-the-Loop), và cấu hình lớp AI Trust Layer gồm Data Masking che thông tin định danh cùng Enterprise API có Zero Data Retention hoặc chứng nhận SOC 2 Type II.
+- question: Doanh nghiệp SME cần chuẩn bị điều kiện dữ liệu và bảo mật gì trước khi
+    triển khai AI No-Code thay thế một phần ERP?
+  answer: Doanh nghiệp cần chuẩn hóa bộ mã SKU và danh mục khách hàng (Master Data),
+    thiết lập quy ước coi các trường null từ OCR là tín hiệu cần duyệt tay (Human-in-the-Loop),
+    và cấu hình lớp AI Trust Layer gồm Data Masking che thông tin định danh cùng Enterprise
+    API có Zero Data Retention hoặc chứng nhận SOC 2 Type II.
 sources:
-  - title: Recommendation for packing list software with dependable OCR?
-    url: https://www.reddit.com/r/logistics/comments/1tas1x6/recommendation_for_packing_list_software_with/
-  - title: Invoice Automation in n8n – extract data from many invoices at once into Google Sheets [Workflow Included]
-    url: https://www.reddit.com/r/n8n/comments/1vkg0j3/invoice_automation_in_n8n_extract_data_from_many/
-  - title: I built an n8n workflow to automatically match supplier invoices with delivery notes
-    url: https://www.reddit.com/r/n8n/comments/1vsj9ms/i_built_an_n8n_workflow_to_automatically_match/
-  - title: "Understanding AI Trust Layers: Core Principles and Implementation | Adlib News"
-    url: https://www.adlibsoftware.com/news/ai-trust-layer
-  - title: "Data masking explained: techniques, use cases, and limits"
-    url: https://netwrix.com/en/resources/blog/data-masking
-  - title: "Data Redaction Guide: Protect Sensitive Information | AI-Redact | AI-Redact"
-    url: https://ai-redact.com/blog/data-redaction-guide
+- title: Recommendation for packing list software with dependable OCR?
+  url: https://www.reddit.com/r/logistics/comments/1tas1x6/recommendation_for_packing_list_software_with/
+- title: Invoice Automation in n8n – extract data from many invoices at once into
+    Google Sheets [Workflow Included]
+  url: https://www.reddit.com/r/n8n/comments/1vkg0j3/invoice_automation_in_n8n_extract_data_from_many/
+- title: I built an n8n workflow to automatically match supplier invoices with delivery
+    notes
+  url: https://www.reddit.com/r/n8n/comments/1vsj9ms/i_built_an_n8n_workflow_to_automatically_match/
+- title: 'Understanding AI Trust Layers: Core Principles and Implementation | Adlib
+    News'
+  url: https://www.adlibsoftware.com/news/ai-trust-layer
+- title: 'Data masking explained: techniques, use cases, and limits'
+  url: https://netwrix.com/en/resources/blog/data-masking
+- title: 'Data Redaction Guide: Protect Sensitive Information | AI-Redact | AI-Redact'
+  url: https://ai-redact.com/blog/data-redaction-guide
 ---
 
 > **Bạn có biết**
@@ -92,12 +102,3 @@ Chỉ khi khóa đủ hai lớp dữ liệu sạch và hạ tầng an toàn, SME
 ---
 
 Trước khi nối AI OCR vào sổ công nợ, anh chị hãy ngồi lại cùng kế toán và giao nhận để rà soát bảng mã SKU, bật trạng thái Pending đầu luồng và kiểm tra lại chính sách Zero Data Retention trên tài khoản API của doanh nghiệp mình.
-
-## Tài liệu & Nguồn tham khảo
-
-- [Recommendation for packing list software with dependable OCR?](https://www.reddit.com/r/logistics/comments/1tas1x6/recommendation_for_packing_list_software_with/)
-- [Invoice Automation in n8n – extract data from many invoices at once into Google Sheets [Workflow Included]](https://www.reddit.com/r/n8n/comments/1vkg0j3/invoice_automation_in_n8n_extract_data_from_many/)
-- [I built an n8n workflow to automatically match supplier invoices with delivery notes](https://www.reddit.com/r/n8n/comments/1vsj9ms/i_built_an_n8n_workflow_to_automatically_match/)
-- [Understanding AI Trust Layers: Core Principles and Implementation | Adlib News](https://www.adlibsoftware.com/news/ai-trust-layer)
-- [Data masking explained: techniques, use cases, and limits](https://netwrix.com/en/resources/blog/data-masking)
-- [Data Redaction Guide: Protect Sensitive Information | AI-Redact | AI-Redact](https://ai-redact.com/blog/data-redaction-guide)

@@ -1,61 +1,81 @@
 ---
 title: Dùng AI và No Code thay thế ERP đắt tiền cho SME xuất nhập khẩu
-description: Doanh nghiệp SME XNK có thể dùng n8n + AI OCR + Google Sheets (15–50 USD/tháng) thay ERP 500tr–2 tỷ, giảm 60% phí hóa đơn, kèm Data Masking bảo mật.
-publishDate: 2026-11-13
+description: Doanh nghiệp SME XNK có thể dùng n8n + AI OCR + Google Sheets (15–50
+  USD/tháng) thay ERP 500tr–2 tỷ, giảm 60% phí hóa đơn, kèm Data Masking bảo mật.
+publishDate: '2026-11-13'
 category: Ứng Dụng AI Trong XNK
 headlinePhoto: /media/mda-xnk-ai-1.webp
-headlinePhotoAlt: "Hình ảnh minh họa cho bài viết: Dùng AI và No Code thay thế ERP đắt tiền cho SME xuất nhập khẩu"
+headlinePhotoAlt: 'Hình ảnh minh họa cho bài viết: Dùng AI và No Code thay thế ERP
+  đắt tiền cho SME xuất nhập khẩu'
 headlinePhotoCaption: Chuyên mục Ứng Dụng AI Trong XNK — MDA Agro-Export Hub
 author: Tuệ Phạm (Mr. Tuệ)
 readingTime: 7 phút đọc
 tags:
-  - ai-no-code
-  - thay-the-erp
-  - n8n-ocr
-  - cong-no-xnk
-  - data-masking
+- kinship/content
+- ai-no-code
+- thay-the-erp
+- n8n-ocr
+- cong-no-xnk
 faqSchema:
-  - question: Làm thế nào để xây dựng luồng n8n và AI OCR bóc tách hóa đơn vào Google Sheets mà không bị ghi trùng hoặc sót chứng từ?
-    answer: "Quy trình gồm 5 bước: nhận PDF qua Gmail/Drive trigger và ghi ngay trạng thái Pending; tách text hoặc gọi AI OCR bóc tách JSON theo schema chuẩn; chạy mã kiểm tra toán học (net + tax = total) và chống trùng số hóa đơn; đẩy dữ liệu hợp lệ vào Google Sheets; và gắn cờ Needs review gửi cảnh báo cho kế toán kiểm duyệt thủ công."
-  - question: Doanh nghiệp SME cần chuẩn bị điều kiện dữ liệu và bảo mật gì trước khi triển khai AI No-Code thay thế một phần ERP?
-    answer: Doanh nghiệp cần chuẩn hóa bộ mã SKU và danh mục khách hàng (Master Data), thiết lập quy ước coi các trường null từ OCR là tín hiệu cần duyệt tay (Human-in-the-Loop), và cấu hình lớp AI Trust Layer gồm Data Masking che thông tin định danh cùng Enterprise API có Zero Data Retention hoặc chứng nhận SOC 2 Type II.
+- question: Làm thế nào để xây dựng luồng n8n và AI OCR bóc tách hóa đơn vào Google
+    Sheets mà không bị ghi trùng hoặc sót chứng từ?
+  answer: 'Quy trình gồm 5 bước: nhận PDF qua Gmail/Drive trigger và ghi ngay trạng
+    thái Pending; tách text hoặc gọi AI OCR bóc tách JSON theo schema chuẩn; chạy
+    mã kiểm tra toán học (net + tax = total) và chống trùng số hóa đơn; đẩy dữ liệu
+    hợp lệ vào Google Sheets; và gắn cờ Needs review gửi cảnh báo cho kế toán kiểm
+    duyệt thủ công.'
+- question: Doanh nghiệp SME cần chuẩn bị điều kiện dữ liệu và bảo mật gì trước khi
+    triển khai AI No-Code thay thế một phần ERP?
+  answer: Doanh nghiệp cần chuẩn hóa bộ mã SKU và danh mục khách hàng (Master Data),
+    thiết lập quy ước coi các trường null từ OCR là tín hiệu cần duyệt tay (Human-in-the-Loop),
+    và cấu hình lớp AI Trust Layer gồm Data Masking che thông tin định danh cùng Enterprise
+    API có Zero Data Retention hoặc chứng nhận SOC 2 Type II.
 sources:
-  - title: ERP vs Tally/Xero/Quickbooks
-    url: https://www.reddit.com/r/smallbusiness/comments/1uvzds1/erp_vs_tallyxeroquickbooks/
-  - title: which ERP system do you recommend?
-    url: https://www.reddit.com/r/smallbusiness/comments/1qm23vm/which_erp_system_do_you_recommend/
-  - title: I got tired of Excel spreadsheets and expensive $100/mo ERP subscriptions, so I built my own lightweight inventory and order management tool for small businesses.
-    url: https://www.reddit.com/r/smallbusiness/comments/1wt2phy/i_got_tired_of_excel_spreadsheets_and_expensive/
-  - title: Looking for import/export data
-    url: https://www.reddit.com/r/logistics/comments/1ugc5s7/looking_for_importexport_data/
-  - title: Recommendation for packing list software with dependable OCR?
-    url: https://www.reddit.com/r/logistics/comments/1tas1x6/recommendation_for_packing_list_software_with/
-  - title: Will night-shift logistics data entry still exist in 10–20 years?
-    url: https://www.reddit.com/r/logistics/comments/1uaxczr/will_nightshift_logistics_data_entry_still_exist/
-  - title: I built an invoice→Google Sheets pipeline that never logs the same invoice twice (free template)
-    url: https://www.reddit.com/r/n8n/comments/1vnh60q/i_built_an_invoicegoogle_sheets_pipeline_that/
-  - title: Invoice Automation in n8n – extract data from many invoices at once into Google Sheets [Workflow Included]
-    url: https://www.reddit.com/r/n8n/comments/1vkg0j3/invoice_automation_in_n8n_extract_data_from_many/
-  - title: I built an n8n workflow to automatically match supplier invoices with delivery notes
-    url: https://www.reddit.com/r/n8n/comments/1vsj9ms/i_built_an_n8n_workflow_to_automatically_match/
-  - title: "AI automation: a guide to Make, n8n and intelligent workflows | Tecnocim Innova"
-    url: https://tecnociminnova.com/en/news/ai-automation-make-n8n
-  - title: Smart invoice collection system with GPT-4.1, Gmail & Google Sheets | n8n workflow template
-    url: https://n8n.io/workflows/5391-smart-invoice-collection-system-with-gpt-41-gmail-and-google-sheets
-  - title: Build Enterprise-Level Invoice Automation in an Afternoon | Roshan Nane posted on the topic | LinkedIn
-    url: https://www.linkedin.com/posts/roshannane_financeautomation-ai-smallbusiness-activity-7517059227073441792-TrKe
-  - title: Tất tần tật các loại chi phí triển khai ERP cho doanh nghiệp
-    url: https://amis.misa.vn/46173/chi-phi-trien-khai-erp
-  - title: "Top 5 phần mềm ERP tốt nhất ở Việt Nam: Đánh giá và lựa chọn phù hợp cho doanh nghiệp"
-    url: https://blog.mbw.vn/top-5-phan-mem-erp-tot-nhat-o-viet-nam-danh-gia-va-lua-chon-phu-hop-cho-doanh-nghiep
-  - title: Top 12 công ty cung cấp phần mềm ERP tốt tại Việt Nam
-    url: https://arito.vn/top-12-cong-ty-phan-mem-erp-tot-nhat-2025
-  - title: "Understanding AI Trust Layers: Core Principles and Implementation | Adlib News"
-    url: https://www.adlibsoftware.com/news/ai-trust-layer
-  - title: "Data masking explained: techniques, use cases, and limits"
-    url: https://netwrix.com/en/resources/blog/data-masking
-  - title: "Data Redaction Guide: Protect Sensitive Information | AI-Redact | AI-Redact"
-    url: https://ai-redact.com/blog/data-redaction-guide
+- title: ERP vs Tally/Xero/Quickbooks
+  url: https://www.reddit.com/r/smallbusiness/comments/1uvzds1/erp_vs_tallyxeroquickbooks/
+- title: which ERP system do you recommend?
+  url: https://www.reddit.com/r/smallbusiness/comments/1qm23vm/which_erp_system_do_you_recommend/
+- title: I got tired of Excel spreadsheets and expensive $100/mo ERP subscriptions,
+    so I built my own lightweight inventory and order management tool for small businesses.
+  url: https://www.reddit.com/r/smallbusiness/comments/1wt2phy/i_got_tired_of_excel_spreadsheets_and_expensive/
+- title: Looking for import/export data
+  url: https://www.reddit.com/r/logistics/comments/1ugc5s7/looking_for_importexport_data/
+- title: Recommendation for packing list software with dependable OCR?
+  url: https://www.reddit.com/r/logistics/comments/1tas1x6/recommendation_for_packing_list_software_with/
+- title: Will night-shift logistics data entry still exist in 10–20 years?
+  url: https://www.reddit.com/r/logistics/comments/1uaxczr/will_nightshift_logistics_data_entry_still_exist/
+- title: I built an invoice→Google Sheets pipeline that never logs the same invoice
+    twice (free template)
+  url: https://www.reddit.com/r/n8n/comments/1vnh60q/i_built_an_invoicegoogle_sheets_pipeline_that/
+- title: Invoice Automation in n8n – extract data from many invoices at once into
+    Google Sheets [Workflow Included]
+  url: https://www.reddit.com/r/n8n/comments/1vkg0j3/invoice_automation_in_n8n_extract_data_from_many/
+- title: I built an n8n workflow to automatically match supplier invoices with delivery
+    notes
+  url: https://www.reddit.com/r/n8n/comments/1vsj9ms/i_built_an_n8n_workflow_to_automatically_match/
+- title: 'AI automation: a guide to Make, n8n and intelligent workflows | Tecnocim
+    Innova'
+  url: https://tecnociminnova.com/en/news/ai-automation-make-n8n
+- title: Smart invoice collection system with GPT-4.1, Gmail & Google Sheets | n8n
+    workflow template
+  url: https://n8n.io/workflows/5391-smart-invoice-collection-system-with-gpt-41-gmail-and-google-sheets
+- title: Build Enterprise-Level Invoice Automation in an Afternoon | Roshan Nane posted
+    on the topic | LinkedIn
+  url: https://www.linkedin.com/posts/roshannane_financeautomation-ai-smallbusiness-activity-7517059227073441792-TrKe
+- title: Tất tần tật các loại chi phí triển khai ERP cho doanh nghiệp
+  url: https://amis.misa.vn/46173/chi-phi-trien-khai-erp
+- title: 'Top 5 phần mềm ERP tốt nhất ở Việt Nam: Đánh giá và lựa chọn phù hợp cho
+    doanh nghiệp'
+  url: https://blog.mbw.vn/top-5-phan-mem-erp-tot-nhat-o-viet-nam-danh-gia-va-lua-chon-phu-hop-cho-doanh-nghiep
+- title: Top 12 công ty cung cấp phần mềm ERP tốt tại Việt Nam
+  url: https://arito.vn/top-12-cong-ty-phan-mem-erp-tot-nhat-2025
+- title: 'Understanding AI Trust Layers: Core Principles and Implementation | Adlib
+    News'
+  url: https://www.adlibsoftware.com/news/ai-trust-layer
+- title: 'Data masking explained: techniques, use cases, and limits'
+  url: https://netwrix.com/en/resources/blog/data-masking
+- title: 'Data Redaction Guide: Protect Sensitive Information | AI-Redact | AI-Redact'
+  url: https://ai-redact.com/blog/data-redaction-guide
 ---
 
 > **Bạn có biết**
@@ -119,24 +139,3 @@ Công cụ AI No-Code chỉ đóng vai trò trợ lý rút ngắn thời gian b�
 ---
 
 Kiểm tra lại quy trình xử lý Invoice và Packing List hiện tại của bạn: nếu đội ngũ đang tốn quá nhiều giờ đối soát Excel, hãy bắt đầu thí điểm luồng n8n + Data Masking trên một nhóm khách hàng nhỏ trước khi quyết định đầu tư ERP lớn.
-
-## Tài liệu & Nguồn tham khảo
-
-- [ERP vs Tally/Xero/Quickbooks](https://www.reddit.com/r/smallbusiness/comments/1uvzds1/erp_vs_tallyxeroquickbooks/)
-- [which ERP system do you recommend?](https://www.reddit.com/r/smallbusiness/comments/1qm23vm/which_erp_system_do_you_recommend/)
-- [I got tired of Excel spreadsheets and expensive $100/mo ERP subscriptions, so I built my own lightweight inventory and order management tool for small businesses.](https://www.reddit.com/r/smallbusiness/comments/1wt2phy/i_got_tired_of_excel_spreadsheets_and_expensive/)
-- [Looking for import/export data](https://www.reddit.com/r/logistics/comments/1ugc5s7/looking_for_importexport_data/)
-- [Recommendation for packing list software with dependable OCR?](https://www.reddit.com/r/logistics/comments/1tas1x6/recommendation_for_packing_list_software_with/)
-- [Will night-shift logistics data entry still exist in 10–20 years?](https://www.reddit.com/r/logistics/comments/1uaxczr/will_nightshift_logistics_data_entry_still_exist/)
-- [I built an invoice→Google Sheets pipeline that never logs the same invoice twice (free template)](https://www.reddit.com/r/n8n/comments/1vnh60q/i_built_an_invoicegoogle_sheets_pipeline_that/)
-- [Invoice Automation in n8n – extract data from many invoices at once into Google Sheets [Workflow Included]](https://www.reddit.com/r/n8n/comments/1vkg0j3/invoice_automation_in_n8n_extract_data_from_many/)
-- [I built an n8n workflow to automatically match supplier invoices with delivery notes](https://www.reddit.com/r/n8n/comments/1vsj9ms/i_built_an_n8n_workflow_to_automatically_match/)
-- [AI automation: a guide to Make, n8n and intelligent workflows | Tecnocim Innova](https://tecnociminnova.com/en/news/ai-automation-make-n8n)
-- [Smart invoice collection system with GPT-4.1, Gmail & Google Sheets | n8n workflow template](https://n8n.io/workflows/5391-smart-invoice-collection-system-with-gpt-41-gmail-and-google-sheets)
-- [Build Enterprise-Level Invoice Automation in an Afternoon | Roshan Nane posted on the topic | LinkedIn](https://www.linkedin.com/posts/roshannane_financeautomation-ai-smallbusiness-activity-7517059227073441792-TrKe)
-- [Tất tần tật các loại chi phí triển khai ERP cho doanh nghiệp](https://amis.misa.vn/46173/chi-phi-trien-khai-erp)
-- [Top 5 phần mềm ERP tốt nhất ở Việt Nam: Đánh giá và lựa chọn phù hợp cho doanh nghiệp](https://blog.mbw.vn/top-5-phan-mem-erp-tot-nhat-o-viet-nam-danh-gia-va-lua-chon-phu-hop-cho-doanh-nghiep)
-- [Top 12 công ty cung cấp phần mềm ERP tốt tại Việt Nam](https://arito.vn/top-12-cong-ty-phan-mem-erp-tot-nhat-2025)
-- [Understanding AI Trust Layers: Core Principles and Implementation | Adlib News](https://www.adlibsoftware.com/news/ai-trust-layer)
-- [Data masking explained: techniques, use cases, and limits](https://netwrix.com/en/resources/blog/data-masking)
-- [Data Redaction Guide: Protect Sensitive Information | AI-Redact | AI-Redact](https://ai-redact.com/blog/data-redaction-guide)

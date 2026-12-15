@@ -1,9 +1,11 @@
 ---
 title: Rủi ro rò rỉ dữ liệu khi nhân viên XNK tự ý upload chứng từ lên AI
-description: Nhân viên XNK tải hợp đồng, tờ khai lên AI công cộng có thể bị phạt tới 5% doanh thu theo Luật 91/2025/QH15 và mất bảo hộ bí mật kinh doanh.
-publishDate: 2026-11-16
+description: Nhân viên XNK tải hợp đồng, tờ khai lên AI công cộng có thể bị phạt tới
+  5% doanh thu theo Luật 91/2025/QH15 và mất bảo hộ bí mật kinh doanh.
+publishDate: '2026-11-16'
 headlinePhoto: /media/mda-xnk-ai-5.webp
-headlinePhotoAlt: "Hình ảnh minh họa cho bài viết: Rủi ro rò rỉ dữ liệu khi nhân viên XNK tự ý upload chứng từ lên AI"
+headlinePhotoAlt: 'Hình ảnh minh họa cho bài viết: Rủi ro rò rỉ dữ liệu khi nhân viên
+  XNK tự ý upload chứng từ lên AI'
 headlinePhotoCaption: Chuyên mục Chứng Từ & Pháp Lý XNK — MDA Agro-Export Hub
 author: Ban Pháp Lý & Tuân Thủ Hải Quan MDA
 featured: true
@@ -109,9 +111,3 @@ Cần kết hợp ba lớp gồm phân loại 28 chứng từ theo 3 cấp độ
 ---
 
 Hãy ban hành ngay quy chế phân loại ba cấp độ cho 28 loại chứng từ, rà soát hồ sơ DPIA nếu đang dùng nền tảng AI đặt máy chủ nước ngoài và chuyển các thao tác bóc tách chứng từ nhạy cảm về Local Middleware nội bộ.
-
-## Tài liệu & Nguồn tham khảo
-
-- [Understanding AI Trust Layers: Core Principles and Implementation | Adlib News](https://www.adlibsoftware.com/news/ai-trust-layer)
-- [Data masking explained: techniques, use cases, and limits](https://netwrix.com/en/resources/blog/data-masking)
-- [Data Redaction Guide: Protect Sensitive Information | AI-Redact | AI-Redact](https://ai-redact.com/blog/data-redaction-guide)

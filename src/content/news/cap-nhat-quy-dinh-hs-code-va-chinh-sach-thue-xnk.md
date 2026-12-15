@@ -1,9 +1,11 @@
 ---
 title: Cập nhật quy định HS Code và chính sách thuế xuất nhập khẩu mới
-description: Thông tư 85/2026/TT-BTC, 42/2026/TT-BCT và 110/2026/TT-BTC thay đổi cách phân loại HS Code, kiểm soát hàng lưỡng dụng và bãi bỏ 22 thông tư thuế cũ.
-publishDate: 2026-11-13
+description: Thông tư 85/2026/TT-BTC, 42/2026/TT-BCT và 110/2026/TT-BTC thay đổi cách
+  phân loại HS Code, kiểm soát hàng lưỡng dụng và bãi bỏ 22 thông tư thuế cũ.
+publishDate: '2026-11-13'
 headlinePhoto: /media/THAY ĐỔI QUY ĐỊNH VỀ HS CODE & CHÍNH SÁCH THUẾ THÁNG 09-2026.webp
-headlinePhotoAlt: "Hình ảnh minh họa cho bài viết: Cập nhật quy định HS Code và chính sách thuế xuất nhập khẩu mới"
+headlinePhotoAlt: 'Hình ảnh minh họa cho bài viết: Cập nhật quy định HS Code và chính
+  sách thuế xuất nhập khẩu mới'
 headlinePhotoCaption: Chuyên mục Chứng Từ & Pháp Lý XNK — MDA Agro-Export Hub
 author: Ban Pháp Lý & Tuân Thủ Hải Quan MDA
 featured: true
@@ -22,11 +24,7 @@ featured: true
 
 Tháng 9/2026 đánh dấu bước ngoặt lớn đối với các doanh nghiệp xuất nhập khẩu tại Việt Nam khi ba thông tư quan trọng chính thức có hiệu lực liên tiếp. Theo tổng hợp từ [MDA Agro-Export Hub](https://mekongdeltaagri.com/argo-export/hs-code-exim-trade-compliance/), các doanh nghiệp cần nắm chắc mốc thời gian và phạm vi tác động của từng văn bản:
 
-| Văn bản pháp quy | Ngày hiệu lực | Nội dung thay đổi cốt lõi | Tác động thực tế tới doanh nghiệp |
-| :--- | :--- | :--- | :--- |
-| **Thông tư 85/2026/TT-BTC** | 15/09/2026 | Cải tổ toàn diện quy trình phân loại, phân tích hàng hóa XNK và chuẩn hóa cơ sở dữ liệu tham chiếu mới | Tác động trực tiếp đến mã HS Code, biểu thuế và kiểm soát thương mại; phá bỏ thói quen sao chép mã HS cũ |
-| **Thông tư 42/2026/TT-BCT** | 12/09/2026 | Bộ Công Thương ban hành danh mục kiểm soát chi tiết đối với hàng hóa lưỡng dụng (Dual-use goods) | Tăng ma sát kiểm tra với thiết bị công nghệ, máy móc công nghiệp và linh kiện điện tử |
-| **Thông tư 110/2026/TT-BTC** | 12/09/2026 | Bãi bỏ 22 Thông tư và 3 Quyết định cũ trong lĩnh vực thuế | Buộc doanh nghiệp kiểm toán lại toàn bộ bảng tham chiếu thuế, SOP nội bộ và trích dẫn pháp lý trên ERP |
+| Văn bản pháp quy | Ngày hiệu lực | Nội dung thay đổi cốt lõi | Tác động thực tế tới doanh nghiệp | |:--- |:--- |:--- |:--- | | **Thông tư 85/2026/TT-BTC** | 15/09/2026 | Cải tổ toàn diện quy trình phân loại, phân tích hàng hóa XNK và chuẩn hóa cơ sở dữ liệu tham chiếu mới | Tác động trực tiếp đến mã HS Code, biểu thuế và kiểm soát thương mại; phá bỏ thói quen sao chép mã HS cũ | | **Thông tư 42/2026/TT-BCT** | 12/09/2026 | Bộ Công Thương ban hành danh mục kiểm soát chi tiết đối với hàng hóa lưỡng dụng (Dual-use goods) | Tăng ma sát kiểm tra với thiết bị công nghệ, máy móc công nghiệp và linh kiện điện tử | | **Thông tư 110/2026/TT-BTC** | 12/09/2026 | Bãi bỏ 22 Thông tư và 3 Quyết định cũ trong lĩnh vực thuế | Buộc doanh nghiệp kiểm toán lại toàn bộ bảng tham chiếu thuế, SOP nội bộ và trích dẫn pháp lý trên ERP |
 
 Nếu doanh nghiệp vẫn đang vận hành theo lối mòn tra cứu thủ công, nguy cơ vướng kiểm tra sau thông quan hoặc bị giữ hàng tại cảng sẽ tăng lên đáng kể.
 
@@ -55,7 +53,3 @@ Các đội ngũ kế toán thuế, chứng từ XNK và quản trị hệ thố
 ---
 
 Hãy lập tức rà soát lại danh mục mã HS Code, thông số kỹ thuật hàng hóa và cập nhật bảng tham chiếu pháp lý thuế trong SOP nội bộ để tránh trỏ nhầm vào 22 Thông tư đã hết hiệu lực.
-
-## Tài liệu & Nguồn tham khảo
-
-

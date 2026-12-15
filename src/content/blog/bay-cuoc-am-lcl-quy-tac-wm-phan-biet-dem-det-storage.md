@@ -4,7 +4,7 @@ description: Bóc tách bẫy cước âm hàng lẻ LCL (-10 USD/CBM), quy tắ
   phân biệt DEM - DET - Storage và cách đàm phán Combined Free Time 14-21 ngày.
 publishDate: '2026-12-15'
 category: Chứng Từ & Pháp Lý XNK
-headlinePhoto: /media/mda-xnk-ai-7.webp
+headlinePhoto: /media/feature-mda-04-lcl-dem-det-storage.webp
 headlinePhotoAlt: Chuyên viên logistics kiểm tra bảng cước hàng lẻ LCL và điều khoản
   Combined Free Time
 headlinePhotoCaption: Chuyên mục Chứng Từ & Pháp Lý XNK — MDA Agro-Export Hub
@@ -84,6 +84,10 @@ Tổng chi phí thực tế của một lô LCL luôn bằng **Local Charges đ�
 
 *Xem video ngắn Tập #04 ở đầu bài hoặc tham khảo thêm [cách kiểm soát dữ liệu chứng từ và chi phí logistics](/blog/chuan-bi-du-lieu-bao-mat-ai-no-code-thay-erp-sme) tại MDA Hub.*
 
+- *Căn cứ thực chứng:*,
+
+- *Căn cứ thực chứng:*,
+
 ## Quy tắc tính cước trọng lượng hay thể tích trong vận tải hàng lẻ
 
 Bên cạnh bẫy cước âm, lỗi tính nhầm dự toán cước LCL theo cân nặng thuần túy cũng khiến nhiều doanh nghiệp nông sản bị hụt biên lợi nhuận. Trong vận tải biển hàng lẻ, đơn vị tính cước chuẩn gọi là **Revenue Ton (RT)** áp dụng theo **quy tắc W/M (Weight or Measurement)** — nghĩa là tính theo trọng lượng hoặc thể tích, lấy con số nào lớn hơn.
@@ -94,6 +98,10 @@ Cách quy đổi chuẩn tại các cảng biển chính là **1 CBM = 1.000 kg 
 - **Mức tối thiểu (Minimum charge):** Nếu cả trọng lượng và thể tích đều dưới 1 (ví dụ 0,5 tấn và 0,6 CBM), đa số tuyến cảng biển chính vẫn thu mức tối thiểu là **1,0 RT**.
 
 Ngoài ra, với các lô hàng LCL đi sâu vào điểm nội địa Mỹ hoặc Canada (IPI), tỷ lệ quy đổi W/M có thể bị siết chặt hơn về mức 1 CBM = 363 kg hoặc 500 kg, và mức tối thiểu lên tới 2,0 đến 3,0 RT. Trên các lô nhỏ dưới 5 RT, tổng phụ phí hai đầu cảng thường cao hơn cả tiền cước biển cơ bản, nên nhân sự XNK phải cộng đủ cả Local Charges vào bảng giá thành.
+
+- *Căn cứ thực chứng:*,
+
+- *Căn cứ thực chứng:*,
 
 ## Phân biệt rạch ròi ba loại phí lưu bãi và lưu vỏ container tại cảng
 
@@ -110,6 +118,10 @@ Bảng dưới đây phân tách rạch ròi ba loại phí này để anh chị
 
 Điểm quan trọng nhất cần nhớ là **xin được miễn phí DEM và DET từ hãng tàu không đồng nghĩa với việc được miễn Storage của cảng**. Vì vậy, khi hàng nhập khẩu bị giữ lại để kiểm tra chuyên ngành hoặc hàng xuất bị rớt tàu (rolling), kế hoạch điều xe và thông quan phải tính riêng cả đồng hồ Storage của cảng.
 
+- *Căn cứ thực chứng:*,
+
+- *Căn cứ thực chứng:*,
+
 ## Cách đàm phán quỹ ngày miễn phí gộp từ mười bốn đến hai mươi mốt ngày
 
 Với các mặt hàng nông sản hoặc hàng cần kiểm dịch thực vật ở cảng đích, quỹ Free Time mặc định 3 đến 7 ngày thường không bao giờ đủ. Nếu hãng tàu cấp tách riêng 5 ngày DEM (trong cảng) và 5 ngày DET (ngoài cảng), khi hàng thông quan nhanh chỉ mất 2 ngày DEM nhưng kéo về kho xa mất 7 ngày mới trả rỗng, 3 ngày DEM dư ra hoàn toàn không được bù sang cho DET.
@@ -122,6 +134,10 @@ Giải pháp thực chiến nhất là yêu cầu hãng tàu hoặc forwarder c�
 3. **Kiểm tra lại điểm hòa vốn LCL và FCL:** Khi sản lượng LCL tiến gần ngưỡng 12 đến 15 CBM, hãy so sánh tổng chi phí LCL (bao gồm phụ phí cảng đích) với phương án đi nguyên container 20GP để vừa chủ động Combined Free Time, vừa tránh bị phụ thuộc lịch rút hàng chung.
 
 Làm logistics bài bản là chặn các khoản phí ẩn ngay trên bàn đàm phán trước khi tàu nhổ neo, thay vì chờ hóa đơn phạt gửi về rồi mới đi xin giảm giá. Anh chị có thể đọc thêm [cách rà soát bộ chứng từ chuẩn xác](/blog/so-sanh-giai-phap-ai-ra-soat-bo-chung-tu-xnk) để tránh kẹt hàng tại cảng vì sai sót giấy tờ.
+
+- *Căn cứ thực chứng:*,
+
+- *Căn cứ thực chứng:*,
 
 ---
 

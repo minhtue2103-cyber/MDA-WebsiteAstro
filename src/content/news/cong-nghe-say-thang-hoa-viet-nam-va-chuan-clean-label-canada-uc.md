@@ -1,9 +1,12 @@
 ---
 title: Công nghệ sấy thăng hoa Việt Nam đáp ứng chuẩn Clean Label Canada Úc
-description: Các nhà máy chế biến Việt Nam dùng sấy thăng hoa giữ 98% dưỡng chất, điều chỉnh Brix cơ học không đường hóa học, đạt chuẩn BRCGS, IFS Food vào Canada và Úc.
-publishDate: 2026-11-13
+description: Các nhà máy chế biến Việt Nam dùng sấy thăng hoa giữ 98% dưỡng chất,
+  điều chỉnh Brix cơ học không đường hóa học, đạt chuẩn BRCGS, IFS Food vào Canada
+  và Úc.
+publishDate: '2026-11-13'
 headlinePhoto: /media/mda-xnk-ai-4.webp
-headlinePhotoAlt: "Hình ảnh minh họa cho bài viết: Công nghệ sấy thăng hoa Việt Nam đáp ứng chuẩn Clean Label Canada Úc"
+headlinePhotoAlt: 'Hình ảnh minh họa cho bài viết: Công nghệ sấy thăng hoa Việt Nam
+  đáp ứng chuẩn Clean Label Canada Úc'
 headlinePhotoCaption: Chuyên mục Chứng Từ & Pháp Lý XNK — MDA Agro-Export Hub
 author: Ban Pháp Lý & Tuân Thủ Hải Quan MDA
 featured: true
@@ -44,18 +47,10 @@ Tại Việt Nam, các nhà máy chế biến sâu hàng đầu đã đầu tư 
 
 Ở chiều ngược lại, để vượt qua sự hoài nghi của các chuỗi bán lẻ Bắc Mỹ và châu Úc, các nhà máy chế biến nông sản Việt Nam phải chứng minh năng lực bằng hồ sơ pháp lý và kiểm toán minh bạch:
 
-| Trụ cột tuân thủ | Yêu cầu thực thi tại nhà máy | Giá trị pháp lý khi thông quan |
-| :--- | :--- | :--- |
-| **Minh bạch R&D** | Cung cấp đầy đủ Specification Sheets, cam kết pháp lý `0% Phụ gia - 0% Đường bổ sung`, sẵn sàng mở **Virtual Audits** từ xa | Giúp người mua xác thực quy trình sản xuất theo thời gian thực |
-| **Chứng nhận GFSI** | Duy trì vận hành quy mô lớn theo chuẩn **BRCGS** và **IFS Food** | Ngôn ngữ an toàn thực phẩm chung được các hệ thống siêu thị toàn cầu công nhận |
-| **Hồ sơ thị trường đích** | Đầy đủ mã **FDA**, chứng nhận **Kosher / Halal** và tuân thủ [chứng từ BICON Úc](/blog/chung-tu-tuan-thu-bicon-va-kiem-dich-sinh-hoc-xuat-khau-uc) | Đảm bảo mỗi lô hàng đều vững chắc về mặt pháp lý ngay tại cảng nhập khẩu |
+| Trụ cột tuân thủ | Yêu cầu thực thi tại nhà máy | Giá trị pháp lý khi thông quan | |:--- |:--- |:--- | | **Minh bạch R&D** | Cung cấp đầy đủ Specification Sheets, cam kết pháp lý `0% Phụ gia - 0% Đường bổ sung`, sẵn sàng mở **Virtual Audits** từ xa | Giúp người mua xác thực quy trình sản xuất theo thời gian thực | | **Chứng nhận GFSI** | Duy trì vận hành quy mô lớn theo chuẩn **BRCGS** và **IFS Food** | Ngôn ngữ an toàn thực phẩm chung được các hệ thống siêu thị toàn cầu công nhận | | **Hồ sơ thị trường đích** | Đầy đủ mã **FDA**, chứng nhận **Kosher / Halal** và tuân thủ [chứng từ BICON Úc](/blog/chung-tu-tuan-thu-bicon-va-kiem-dich-sinh-hoc-xuat-khau-uc) | Đảm bảo mỗi lô hàng đều vững chắc về mặt pháp lý ngay tại cảng nhập khẩu |
 
 Khi hạ tầng sấy thăng hoa hiện đại kết hợp cùng hương vị trái cây nhiệt đới đặc trưng của Việt Nam và hồ sơ tuân thủ chuẩn mực, Clean-Label không còn là rào cản kỹ thuật mà trở thành lợi thế cạnh tranh bền vững cho doanh nghiệp xuất khẩu.
 
 ---
 
 Trước khi ký hợp đồng cung ứng trái cây chế biến sang Canada, Úc hay EU, hãy yêu cầu nhà máy cung cấp báo cáo sắc ký, thông số điều chỉnh Brix cơ học và chứng nhận BRCGS/IFS Food còn hiệu lực.
-
-## Tài liệu & Nguồn tham khảo
-
-- [Understanding AI Trust Layers: Core Principles and Implementation | Adlib News](https://www.adlibsoftware.com/news/ai-trust-layer)
